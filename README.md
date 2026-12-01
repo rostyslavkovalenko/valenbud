@@ -1,69 +1,58 @@
-# VALENBUD — Renovation Company Website
+# VALENBUD — Renovation and Construction Services
 
-A responsive presentation website for a fictional renovation and finishing company based in Darłowo, Poland.
+Official website of VALENBUD, a renovation and finishing company serving Darłowo, Sławno, Koszalin, Dąbki, and nearby towns in Poland.
 
-**Live website:** https://valenbud.vercel.app/
-**GitHub repository:** https://github.com/rostyslavkovalenko/valenbud
+**Website:** https://valenbud.vercel.app/  
+**Repository:** https://github.com/rostyslavkovalenko/valenbud
 
-## Project Goals
+## Services
 
-* Present the company's renovation and finishing services.
-* Showcase illustrative interior project images.
-* Provide a convenient way for potential clients to get in touch.
-* Create a modern, responsive user experience.
-* Practice professional web development workflows using Git, GitHub, and Vercel.
+- Apartment renovations
+- Interior finishing
+- Tile installation
+- Plastering and painting
+- Interior adaptations and modernizations
+- Other renovation work agreed for each project
 
-## Technologies
+## Contact
 
-* HTML5
-* CSS3
-* JavaScript
-* Git and GitHub
-* Vercel
+- Phone: +48 579 154 203
+- Email: kontakt.valenbud@gmail.com
+- Service area: Darłowo, Sławno, Koszalin, Dąbki, and nearby towns
+- Facebook: https://www.facebook.com/valenbud.official
 
-## Features
+## Technology
 
-* Responsive navigation with a mobile hamburger menu.
-* Hero section with a background image.
-* Company introduction section.
-* Renovation and finishing services section.
-* Project gallery with illustrative images.
-* Interactive FAQ using HTML `<details>` elements.
-* Contact section with company information.
-* Responsive footer.
-* Favicon and brand logo.
-* Open Graph metadata for social link previews.
+This is a static website built with HTML, CSS, and JavaScript. It has no package installation or build step.
 
-## Design
+```text
+index.html
+css/style.css
+js/script.js
+images/
+robots.txt
+sitemap.xml
+```
 
-The visual identity uses the following color palette:
+## Run locally
 
-| Color         | HEX       |
-| ------------- | --------- |
-| Ivory         | `#FDFDD0` |
-| Jade Green    | `#006850` |
-| Emerald Green | `#004F2E` |
-| Gold          | `#D4AF37` |
-
-The design follows a Modern Premium direction, combining clean layouts, natural interior photography, and restrained accent colors.
-
-
-## Running Locally
-
-1. Clone the repository.
-2. Open the project folder.
-3. Open `index.html` in a browser, or use the Live Server extension in Visual Studio Code.
-
-No build process is required.
+Open `index.html` in a browser, or serve the project folder with the Live Server extension in Visual Studio Code.
 
 ## Deployment
 
-The website is hosted on Vercel and connected to the GitHub repository. Changes pushed to the `main` branch can trigger automatic deployments.
+The website is hosted on Vercel and connected to the GitHub repository. Changes pushed to the main branch may trigger an automatic deployment.
 
-## Project Status
+## Search visibility
 
-The first version is deployed. Further improvements and final checks are ongoing.
+The site includes Polish metadata for local search, `GeneralContractor` JSON-LD structured data, `robots.txt`, and `sitemap.xml`. Keep the business name, phone number, services, and service area consistent across the visible site, structured data, and business profiles.
 
-## Disclaimer
+Use Google Search Console to monitor indexing and search queries. Keep business details, hours, services, photos, and reviews up to date in Google Business Profile. This README documents the repository; it does not directly set the website's search rankings.
 
-VALENBUD is a fictional company created for portfolio and learning purposes. Project images are illustrative and do not represent verified completed work.
+## Brand colors
+
+| Name | HEX |
+| --- | --- |
+| Ivory | `#FDFDD0` |
+| Jade Green | `#006850` |
+| Emerald Green | `#004F2E` |
+| Gold | `#D4AF37` |
